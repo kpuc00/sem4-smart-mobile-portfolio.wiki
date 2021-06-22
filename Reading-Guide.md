@@ -17,7 +17,7 @@ After we receive the grades of a finished block, we need to do our own evaluatio
 
 ## Learning outcomes
 
-These are the new skills which we will acquire or improve during the semester:
+These are the new skills which we will acquire or improve during the semester while working on the projects:
 
 - **Problem definition / Concepting** - You show you can convert a problem or opportunity into multiple smart mobile concepts based on thorough analysis.
 - **Mobile User Experience / Interaction Design** - You translate concepts into user friendly designs and validate these designs through user tested iterations.
