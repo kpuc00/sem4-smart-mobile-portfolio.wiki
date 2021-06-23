@@ -12,7 +12,7 @@ However as we now work at home the concept of Connfy needs to be changed as well
 
 ## What have we done
 
-You can review the way how we came up with the design and ideas and read more detailed information about the group project in our group wiki page **[here](https://git.fhict.nl/I428100/s4-smart-mobile-duo-kristiyan-and-kristian/-/wikis/Industry-project)**.
+You can review the way how we came up with the design and ideas and read more detailed information about the group project in our group wiki page **[here](https://github.com/kpuc00/sem4-smart-mobile-group-repo/wiki/Industry-project)**.
 
 ## Мy participation in the project
 
